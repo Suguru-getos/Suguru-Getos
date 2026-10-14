@@ -2,7 +2,7 @@
 <p align="center">   ${{\color{#558d9d} ♡ *ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚ }}$ 
  
   <div align="center">
-  <a href="https://guns.lol/2ugurugeto">suncolored </a>
+  <a href="https://guns.lol/2ugurugeto"> guns.lol </a>
 
  <div align="center">
   <summary>$$\color{#558d9d}\text{my\ art}$$</summary>
