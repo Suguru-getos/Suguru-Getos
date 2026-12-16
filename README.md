@@ -28,11 +28,12 @@ my art
  <div align="center">
 <img width="838" height="306" alt="image" src="https://github.com/user-attachments/assets/1197ebb2-91cd-411b-af2d-f0e8b524805b" /> 
   <img width="465" height="348" alt="image" src="https://github.com/user-attachments/assets/5a289891-7115-45d4-8d03-238362ede085" />
-  <img width="104" height="84" alt="b889fx" src="https://github.com/user-attachments/assets/5b734a6c-ee14-4695-9066-d671c81baf18" />
-
+ 
   
   <div align="center"> 
    my wife / husband
+    <img width="104" height="84" alt="b889fx" src="https://github.com/user-attachments/assets/5b734a6c-ee14-4695-9066-d671c81baf18" />
+
 <img width="104" height="84" alt="b889h1" src="https://github.com/user-attachments/assets/8cf76b57-cbf9-4b98-9685-153819a6e3fd" />
 
 
