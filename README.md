@@ -32,6 +32,8 @@ my art
   
   <div align="center"> 
    my wife / husband
+     
+  <div align="center"> 
     <img width="104" height="84" alt="b889fx" src="https://github.com/user-attachments/assets/5b734a6c-ee14-4695-9066-d671c81baf18" />
 
 <img width="104" height="84" alt="b889h1" src="https://github.com/user-attachments/assets/8cf76b57-cbf9-4b98-9685-153819a6e3fd" />
