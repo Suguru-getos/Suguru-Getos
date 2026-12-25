@@ -26,17 +26,14 @@ my art
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/9847e327-77e2-42cb-b0c5-762e3c86d5cc" />
 
  <div align="center">
-<img width="838" height="306" alt="image" src="https://github.com/user-attachments/assets/1197ebb2-91cd-411b-af2d-f0e8b524805b" /> 
-  <img width="465" height="348" alt="image" src="https://github.com/user-attachments/assets/5a289891-7115-45d4-8d03-238362ede085" />
- <img width="526" height="331" alt="image" src="https://github.com/user-attachments/assets/71c4bf02-9a7a-4cff-b5fb-4f280fbc4f71" />
-
-  
-  <div align="center"> 
-   my wife / husband
+<img width="838" height="306" alt="image" src="https://github.com/user-attachments/assets/1197ebb2-91cd-411b-af2d-f0e8b524805b" />
      
-  <div align="center"> 
-    <img width="104" height="84" alt="b889fx" src="https://github.com/user-attachments/assets/5b734a6c-ee14-4695-9066-d671c81baf18" />
+  
+  <table>
+    <tr>
+      <td>
+           <img width="141" height="89" alt="image" src="https://github.com/user-attachments/assets/664a8a94-cf81-4905-a0d4-5c70e237e554" />
+<img width="151" height="113" alt="image" src="https://github.com/user-attachments/assets/ccc95be4-03c9-4aa6-a6eb-60a1a7211378" />
 
-<img width="104" height="84" alt="b889h1" src="https://github.com/user-attachments/assets/8cf76b57-cbf9-4b98-9685-153819a6e3fd" />
 
 
