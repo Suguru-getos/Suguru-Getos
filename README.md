@@ -19,8 +19,6 @@ my art
 <img width="792" height="407" alt="image" src="https://github.com/user-attachments/assets/0944bfba-563a-49bf-9565-8b14bb96724d" />
 
 
- <div align="center">
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/9847e327-77e2-42cb-b0c5-762e3c86d5cc" />
 
  <div align="center">
 <img width="838" height="306" alt="image" src="https://github.com/user-attachments/assets/1197ebb2-91cd-411b-af2d-f0e8b524805b" />
