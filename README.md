@@ -30,6 +30,7 @@ my art
            <img width="141" height="89" alt="image" src="https://github.com/user-attachments/assets/664a8a94-cf81-4905-a0d4-5c70e237e554" />
 <img width="151" height="113" alt="image" src="https://github.com/user-attachments/assets/ccc95be4-03c9-4aa6-a6eb-60a1a7211378" />
 
+<img width="62" height="50" alt="image" src="https://github.com/user-attachments/assets/d32fbc36-ae9a-45a5-a687-a52420b2d22e" />
 
 
 <img width="311" height="117" alt="image" src="https://github.com/user-attachments/assets/00d9333e-b083-46fb-b04d-558ad4b696a7" /> <img width="283" height="42" alt="image" src="https://github.com/user-attachments/assets/3b5a47c6-381e-4fe1-8c7b-bd0ed5f50d39" />
