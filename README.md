@@ -13,24 +13,10 @@ my art
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=316x3ee2a73zalu7xvgh2gde5jxa&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316x3ee2a73zalu7xvgh2gde5jxa&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true">
 
+<a href="https://tofusfriends.straw.page/"> friend strawpage! check it out </a>
 
 
    <div align="center">
 <img width="792" height="407" alt="image" src="https://github.com/user-attachments/assets/0944bfba-563a-49bf-9565-8b14bb96724d" />
 
 
-
- <div align="center">
-<img width="838" height="306" alt="image" src="https://github.com/user-attachments/assets/1197ebb2-91cd-411b-af2d-f0e8b524805b" />
-     
-  
-  <table>
-    <tr>
-      <td>
-           <img width="141" height="89" alt="image" src="https://github.com/user-attachments/assets/664a8a94-cf81-4905-a0d4-5c70e237e554" />
-<img width="151" height="113" alt="image" src="https://github.com/user-attachments/assets/ccc95be4-03c9-4aa6-a6eb-60a1a7211378" />
-
-<img width="62" height="50" alt="image" src="https://github.com/user-attachments/assets/d32fbc36-ae9a-45a5-a687-a52420b2d22e" />
-
-
-<img width="311" height="117" alt="image" src="https://github.com/user-attachments/assets/00d9333e-b083-46fb-b04d-558ad4b696a7" /> <img width="283" height="42" alt="image" src="https://github.com/user-attachments/assets/3b5a47c6-381e-4fe1-8c7b-bd0ed5f50d39" />
