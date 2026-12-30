@@ -19,4 +19,5 @@ my art
    <div align="center">
 <img width="792" height="407" alt="image" src="https://github.com/user-attachments/assets/0944bfba-563a-49bf-9565-8b14bb96724d" />
 
-
+<div align="center">
+<img width="1920" height="228" alt="5d9ec9f98450ca4ee9c573c0d888f1a2" src="https://github.com/user-attachments/assets/b37cbb92-6814-4e09-af9a-7d433f798615" />
