@@ -1,6 +1,8 @@
+
  <div align="center">
-my art
-    <div align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=682FC0F6&width=435&lines=Suguru+Geto+is+life+and+so+is+purple" alt="Typing SVG" /></a>
+
+ <div align="center">
 <img width="329" height="171" alt="image" src="https://github.com/user-attachments/assets/5a015d29-8a2b-48af-9c22-010bca4c13cf" />
 
 
