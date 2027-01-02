@@ -13,11 +13,12 @@
 
 <p align="Right">
 
-<div align="center">
+<div align="Left">
    <details>
      <summary> ᴛʜᴀɴᴋ ʏᴏᴜ  </summary>
     <br>
   <div align="center">
 ┆  <a href="https://github.com/pt-fandom"> ᴘᴛ-ꜰᴀɴᴅᴏᴍꜱ</a> ᴛᴏ ᴍᴀᴋᴇ ᴍᴇ ꜱᴜɢᴜʀᴜ ɢᴇᴛᴏ ᴏꜰ ᴊᴊᴋ ┆
    <br>
-  </div>
+  </div> 
+
