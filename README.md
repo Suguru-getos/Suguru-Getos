@@ -23,3 +23,6 @@
 
 <div align="center">
 <img width="1920" height="228" alt="5d9ec9f98450ca4ee9c573c0d888f1a2" src="https://github.com/user-attachments/assets/b37cbb92-6814-4e09-af9a-7d433f798615" />
+
+   <div align="center">
+ ┆ Thank you <a href="https://github.com/pt-fandom </a>"> Pt-Fandom </a> for making me Suguru Geto from Jjk!  ┆
