@@ -16,7 +16,7 @@
 
 <div align="center">
    <details>
-     <summary> ⋆ ˚｡♡୨ ᴛʜᴀɴᴋ ʏᴏᴜ ୧♡ <img width="102" height="108" alt="image" src="https://github.com/user-attachments/assets/b6008ed5-8825-40c4-94c9-ef78ec7592c8" />˚｡⋆</summary>
+     <summary> ⋆ ˚｡♡୨ ᴛʜᴀɴᴋ ʏᴏᴜ ୧♡<img width="51" height="54" alt="image" src="https://github.com/user-attachments/assets/92f83dae-d0f4-46a7-bdae-48620378d066" />˚｡⋆</summary>
     <br>
   <div align="center">
 ┆  <a href="https://github.com/pt-fandom"> ᴘᴛ-ꜰᴀɴᴅᴏᴍꜱ</a> ᴛᴏ ᴍᴀᴋᴇ ᴍᴇ ꜱᴜɢᴜʀᴜ ɢᴇᴛᴏ ᴏꜰ ᴊᴊᴋ ┆
