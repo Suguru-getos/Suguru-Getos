@@ -1,7 +1,7 @@
 
 
   <div align="center">
-   <a href="https://geto-sugurus.straw.page/"> Strawpage <a>  ┆ <a href="https://x.com/Shrimp_Tofu"> X / Twitter <a>  ┆ <a href="https://suguru-geto.atabook.org/"> AtaBook </a>
+   <a href="https://geto-sugurus.straw.page/"> ₊ ⊹StrawP ༘♡  <a>  ┆ <a href="https://x.com/Shrimp_Tofu">˖⁺‧₊˚ X  ˖๋ ࣭ ⭑ <a>  ┆ <a href="https://suguru-geto.atabook.org/"> AtaB ( •̯́ ₃ •̯̀) </a>
 
   <div align="center"> 
 <img width="700" height="292" alt="b332df1cfe8c0a5d45368050c57e9abf" src="https://github.com/user-attachments/assets/60a4e9ee-9c62-492c-a6bc-b6994c4abe66" />
@@ -15,7 +15,7 @@
 
 <div align="center">
    <details>
-     <summary> ᴛʜᴀɴᴋ ʏᴏᴜ  </summary>
+     <summary> ⋆ ˚｡♡୨ ᴛʜᴀɴᴋ ʏᴏᴜ ୧♡ ˚｡⋆</summary>
     <br>
   <div align="center">
 ┆  <a href="https://github.com/pt-fandom"> ᴘᴛ-ꜰᴀɴᴅᴏᴍꜱ</a> ᴛᴏ ᴍᴀᴋᴇ ᴍᴇ ꜱᴜɢᴜʀᴜ ɢᴇᴛᴏ ᴏꜰ ᴊᴊᴋ ┆
@@ -25,7 +25,7 @@
 </div>
 <br> <div align="center">
    <details>
-     <summary> ꜰᴀɴᴅᴏᴍꜱ  </summary>
+     <summary>˖๋ ࣭ ⭑ ꜰᴀɴᴅᴏᴍꜱ ˖๋ ࣭ ⭑ </summary>
     <br>
   <div align="center">
  ┆ᴍᴏꜱᴛ ᴀᴛ: ᴊᴊᴋ , ᴍʜᴀ , ᴏᴘ ┆
