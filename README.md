@@ -15,9 +15,9 @@
 
 <div align="center">
    <details>
-     <summary> Fandoms </summary>
+     <summary> ᴛʜᴀɴᴋ ʏᴏᴜ  </summary>
     <br>
   <div align="center">
-┆ ᴛʜᴀɴᴋ ʏᴏᴜ - <a href="https://github.com/pt-fandom"> ᴘᴛ-ꜰᴀɴᴅᴏᴍꜱ</a> ᴛᴏ ᴍᴀᴋᴇ ᴍᴇ ꜱᴜɢᴜʀᴜ ɢᴇᴛᴏ ᴏꜰ ᴊᴊᴋ ┆
+┆  <a href="https://github.com/pt-fandom"> ᴘᴛ-ꜰᴀɴᴅᴏᴍꜱ</a> ᴛᴏ ᴍᴀᴋᴇ ᴍᴇ ꜱᴜɢᴜʀᴜ ɢᴇᴛᴏ ᴏꜰ ᴊᴊᴋ ┆
    <br>
   </div>
