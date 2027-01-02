@@ -1,4 +1,5 @@
-
+ <div align="center">
+「 ✦ SUGURU GETO ✦ 」
 
   <div align="center">
    <a href="https://geto-sugurus.straw.page/"> ₊ ⊹StrawP ༘♡  <a>  ┆ <a href="https://x.com/Shrimp_Tofu">˖⁺‧₊˚ X  ˖๋ ࣭ ⭑ <a>  ┆ <a href="https://suguru-geto.atabook.org/"> AtaB ( •̯́ ₃ •̯̀) </a>
