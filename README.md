@@ -13,12 +13,25 @@
 
 <p align="Right">
 
-<div align="Left">
+<div align="center">
    <details>
      <summary> ᴛʜᴀɴᴋ ʏᴏᴜ  </summary>
     <br>
   <div align="center">
 ┆  <a href="https://github.com/pt-fandom"> ᴘᴛ-ꜰᴀɴᴅᴏᴍꜱ</a> ᴛᴏ ᴍᴀᴋᴇ ᴍᴇ ꜱᴜɢᴜʀᴜ ɢᴇᴛᴏ ᴏꜰ ᴊᴊᴋ ┆
+     <br>
+  </div>
+  </details>
+</div>
+<br> <div align="center">
+   <details>
+     <summary> ꜰᴀɴᴅᴏᴍꜱ  </summary>
+    <br>
+  <div align="center">
+ ┆ᴍᴏꜱᴛ ᴀᴛ: ᴊᴊᴋ , ᴍʜᴀ , ᴏᴘ ┆
+
+  ┆ꜱᴏᴍᴇᴛɪᴍᴇꜱ ᴀᴛ: ᴛᴍɴᴛ , ʀᴀɪɴᴡᴏʀʟᴅ , ʜᴏʏᴏ , ᴅᴀɴᴅᴀᴅᴀɴ , ᴄʜ , ᴅꜱ  ┆
+  
+┆ʀᴀʀᴇ ᴛᴏ ꜱᴇᴇ ᴍᴇ ᴀᴛ: ᴀʜᴀ , ꜱᴏᴜᴛʜ ᴘᴀʀᴋ , ᴋʀᴋ ┆
    <br>
   </div> 
-
