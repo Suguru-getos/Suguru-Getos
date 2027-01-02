@@ -1,11 +1,4 @@
 
- <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=682FC0F6&width=435&lines=Suguru+Geto+is+life+and+so+is+purple" alt="Typing SVG" /></a>
-
- <div align="center">
-<img width="329" height="171" alt="image" src="https://github.com/user-attachments/assets/5a015d29-8a2b-48af-9c22-010bca4c13cf" />
-
-
 
   <div align="center">
   <a href="https://guns.lol/2ugurugeto"> guns.lol </a> ┆ <a href="https://geto-sugurus.straw.page/"> Strawpage <a> ┆ <a href="https://www.tiktok.com/@suguru_geto_s"> TikTok <a> ┆ <a href="https://x.com/Shrimp_Tofu"> X / Twitter <a> ┆ <a href="https://rentry.co/Sugurgetos "> rentry </a> ┆ <a href="https://suguru-geto.atabook.org/"> AtaBook </a> ┆ <a href="https://cara.app/tofugeto/all"> Cara.app </a>
@@ -24,5 +17,5 @@
 <div align="center">
 <img width="1920" height="228" alt="5d9ec9f98450ca4ee9c573c0d888f1a2" src="https://github.com/user-attachments/assets/b37cbb92-6814-4e09-af9a-7d433f798615" />
 
-   <div align="center">
- ┆ Thank you <a href="https://github.com/pt-fandom </a>"> Pt-Fandom </a> for making me Suguru Geto from Jjk!  ┆
+<img width="620" height="443" alt="25246a285b485bca123bbd7a40ed87c9" src="https://github.com/user-attachments/assets/e2ddb6c4-86bc-452e-bc3e-baeb54cbb9ad" />
+<img width="700" height="292" alt="b332df1cfe8c0a5d45368050c57e9abf" src="https://github.com/user-attachments/assets/60a4e9ee-9c62-492c-a6bc-b6994c4abe66" />
