@@ -12,10 +12,3 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316x3ee2a73zalu7xvgh2gde5jxa&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true">
 
 <a href="https://tofusfriends.straw.page/"> friend strawpage! check it out </a>
-
-
-   <div align="center">
-<img width="792" height="407" alt="image" src="https://github.com/user-attachments/assets/0944bfba-563a-49bf-9565-8b14bb96724d" />
-
-<div align="center">
-<img width="620" height="443" alt="25246a285b485bca123bbd7a40ed87c9" src="https://github.com/user-attachments/assets/e2ddb6c4-86bc-452e-bc3e-baeb54cbb9ad" />
